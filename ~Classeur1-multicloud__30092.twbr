@@ -1,0 +1,923 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0514.2217                               -->
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0514.2217)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Data (dashboard_final)' inline='true' name='federated.045fqjc1mdmfvx1arw7qy0oos4dr' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='dashboard_final' name='excel-direct.0bz82if014bg6b18iprxg0sa3pjx'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/projet-multicloud/dashboard_final.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0bz82if014bg6b18iprxg0sa3pjx' name='Data' table='[Data$]' type='table'>
+          <columns gridOrigin='A1:G5:no:A1:G5:0' header='yes' outcome='6'>
+            <column datatype='integer' name='id' ordinal='0' />
+            <column datatype='string' name='nom' ordinal='1' />
+            <column datatype='string' name='ville' ordinal='2' />
+            <column datatype='string' name='pays' ordinal='3' />
+            <column datatype='integer' name='nb_ventes' ordinal='4' />
+            <column datatype='integer' name='ca_total_euros' ordinal='5' />
+            <column datatype='string' name='source_cloud' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Data]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:G5:no:A1:G5:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[id]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_BE23C4AA909547E2940B0B05DCBCD5A9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>nom</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[nom]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>nom</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RFR_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_BE23C4AA909547E2940B0B05DCBCD5A9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ville</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[ville]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>ville</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RFR_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_BE23C4AA909547E2940B0B05DCBCD5A9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pays</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[pays]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>pays</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RFR_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_BE23C4AA909547E2940B0B05DCBCD5A9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>nb_ventes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[nb_ventes]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>nb_ventes</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_BE23C4AA909547E2940B0B05DCBCD5A9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ca_total_euros</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ca_total_euros]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>ca_total_euros</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_BE23C4AA909547E2940B0B05DCBCD5A9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>source_cloud</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[source_cloud]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>source_cloud</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RFR_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_BE23C4AA909547E2940B0B05DCBCD5A9]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Data' datatype='table' name='[__tableau_internal_object_id__].[Data_BE23C4AA909547E2940B0B05DCBCD5A9]' role='measure' type='quantitative' />
+      <column caption='Ca Total Euros' datatype='integer' name='[ca_total_euros]' role='measure' type='quantitative' />
+      <column caption='Id' datatype='integer' name='[id]' role='dimension' type='ordinal' />
+      <column caption='Nb Ventes' datatype='integer' name='[nb_ventes]' role='measure' type='quantitative' />
+      <column caption='Nom' datatype='string' name='[nom]' role='dimension' type='nominal' />
+      <column caption='Pays' datatype='string' name='[pays]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Source Cloud' datatype='string' name='[source_cloud]' role='dimension' type='nominal' />
+      <column caption='Ville' datatype='string' name='[ville]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <drill-paths>
+        <drill-path name='pays, ville'>
+          <field>[pays]</field>
+          <field>[ville]</field>
+        </drill-path>
+      </drill-paths>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='fr_FR' class='hyper' dbname='C:/Users/pc/AppData/Local/Temp/TableauTemp/#TableauTemp_0t5csw815phb4015tzqrg049o9yc.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/28/2026 06:17:17 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_BE23C4AA909547E2940B0B05DCBCD5A9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>nom</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[nom]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>nom</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LFR_RFR_S2' />
+              <object-id>[Data_BE23C4AA909547E2940B0B05DCBCD5A9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ville</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[ville]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ville</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LFR_RFR_S2' />
+              <object-id>[Data_BE23C4AA909547E2940B0B05DCBCD5A9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>pays</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[pays]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>pays</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LFR_RFR_S2' />
+              <object-id>[Data_BE23C4AA909547E2940B0B05DCBCD5A9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>nb_ventes</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[nb_ventes]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>nb_ventes</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_BE23C4AA909547E2940B0B05DCBCD5A9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ca_total_euros</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[ca_total_euros]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ca_total_euros</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_BE23C4AA909547E2940B0B05DCBCD5A9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>source_cloud</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[source_cloud]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>source_cloud</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LFR_RFR_S2' />
+              <object-id>[Data_BE23C4AA909547E2940B0B05DCBCD5A9]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;FR&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='Data' id='Data_BE23C4AA909547E2940B0B05DCBCD5A9'>
+            <properties context=''>
+              <relation connection='excel-direct.0bz82if014bg6b18iprxg0sa3pjx' name='Data' table='[Data$]' type='table'>
+                <columns gridOrigin='A1:G5:no:A1:G5:0' header='yes' outcome='6'>
+                  <column datatype='integer' name='id' ordinal='0' />
+                  <column datatype='string' name='nom' ordinal='1' />
+                  <column datatype='string' name='ville' ordinal='2' />
+                  <column datatype='string' name='pays' ordinal='3' />
+                  <column datatype='integer' name='nb_ventes' ordinal='4' />
+                  <column datatype='integer' name='ca_total_euros' ordinal='5' />
+                  <column datatype='string' name='source_cloud' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='CA par Pays'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Book Antiqua' fontsize='12'>&lt;</run>
+            <run bold='true' fontname='Book Antiqua' fontsize='12'>Sheet Name</run>
+            <run bold='true' fontname='Book Antiqua' fontsize='12'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (dashboard_final)' name='federated.045fqjc1mdmfvx1arw7qy0oos4dr' />
+          </datasources>
+          <datasource-dependencies datasource='federated.045fqjc1mdmfvx1arw7qy0oos4dr'>
+            <column caption='Ca Total Euros' datatype='integer' name='[ca_total_euros]' role='measure' type='quantitative' />
+            <column-instance column='[pays]' derivation='None' name='[none:pays:nk]' pivot='key' type='nominal' />
+            <column caption='Pays' datatype='string' name='[pays]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[ca_total_euros]' derivation='Sum' name='[sum:ca_total_euros:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[sum:ca_total_euros:qk]</rows>
+        <cols>[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[none:pays:nk]</cols>
+      </table>
+      <simple-id uuid='{1C196DA7-182D-4AC9-B8BE-3F83B1E725B1}' />
+    </worksheet>
+    <worksheet name='Données Fédérées'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Book Antiqua' fontsize='12'>&lt;</run>
+            <run bold='true' fontname='Book Antiqua' fontsize='12'>Sheet Name</run>
+            <run bold='true' fontname='Book Antiqua' fontsize='12'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (dashboard_final)' name='federated.045fqjc1mdmfvx1arw7qy0oos4dr' />
+          </datasources>
+          <datasource-dependencies datasource='federated.045fqjc1mdmfvx1arw7qy0oos4dr'>
+            <column caption='Ca Total Euros' datatype='integer' name='[ca_total_euros]' role='measure' type='quantitative' />
+            <column caption='Id' datatype='integer' name='[id]' role='dimension' type='ordinal' />
+            <column caption='Nb Ventes' datatype='integer' name='[nb_ventes]' role='measure' type='quantitative' />
+            <column caption='Nom' datatype='string' name='[nom]' role='dimension' type='nominal' />
+            <column-instance column='[id]' derivation='None' name='[none:id:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[nom]' derivation='None' name='[none:nom:nk]' pivot='key' type='nominal' />
+            <column-instance column='[pays]' derivation='None' name='[none:pays:nk]' pivot='key' type='nominal' />
+            <column-instance column='[source_cloud]' derivation='None' name='[none:source_cloud:nk]' pivot='key' type='nominal' />
+            <column-instance column='[ville]' derivation='None' name='[none:ville:nk]' pivot='key' type='nominal' />
+            <column caption='Pays' datatype='string' name='[pays]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column caption='Source Cloud' datatype='string' name='[source_cloud]' role='dimension' type='nominal' />
+            <column-instance column='[ca_total_euros]' derivation='Sum' name='[sum:ca_total_euros:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[nb_ventes]' derivation='Sum' name='[sum:nb_ventes:qk]' pivot='key' type='quantitative' />
+            <column caption='Ville' datatype='string' name='[ville]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[sum:nb_ventes:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[sum:ca_total_euros:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[sum:nb_ventes:qk]&quot;</bucket>
+              <bucket>&quot;[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[sum:ca_total_euros:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[:Measure Names]' value='100' />
+            <format attr='height' field='[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[none:source_cloud:nk]' value='22' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[Multiple Values]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.045fqjc1mdmfvx1arw7qy0oos4dr].[none:id:ok] / ([federated.045fqjc1mdmfvx1arw7qy0oos4dr].[none:nom:nk] / ([federated.045fqjc1mdmfvx1arw7qy0oos4dr].[none:ville:nk] / ([federated.045fqjc1mdmfvx1arw7qy0oos4dr].[none:pays:nk] / [federated.045fqjc1mdmfvx1arw7qy0oos4dr].[none:source_cloud:nk]))))</rows>
+        <cols>[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{3606761E-AE07-4D33-B9C8-0B22FD09EDDA}' />
+    </worksheet>
+    <worksheet name='KPI-1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Book Antiqua' fontsize='12'>CA Total (Euros)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (dashboard_final)' name='federated.045fqjc1mdmfvx1arw7qy0oos4dr' />
+          </datasources>
+          <datasource-dependencies datasource='federated.045fqjc1mdmfvx1arw7qy0oos4dr'>
+            <column caption='Ca Total Euros' datatype='integer' name='[ca_total_euros]' role='measure' type='quantitative' />
+            <column-instance column='[ca_total_euros]' derivation='Sum' name='[sum:ca_total_euros:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' value='66' />
+            <format attr='width' value='133' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[sum:ca_total_euros:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{72ACCD52-7F8E-4DD5-9F51-433B30150C7D}' />
+    </worksheet>
+    <worksheet name='KPI-2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Book Antiqua' fontsize='12'>Nb Clients</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (dashboard_final)' name='federated.045fqjc1mdmfvx1arw7qy0oos4dr' />
+          </datasources>
+          <datasource-dependencies datasource='federated.045fqjc1mdmfvx1arw7qy0oos4dr'>
+            <column-instance column='[id]' derivation='CountD' name='[ctd:id:qk]' pivot='key' type='quantitative' />
+            <column caption='Id' datatype='integer' name='[id]' role='dimension' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' value='76' />
+            <format attr='width' value='89' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[ctd:id:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{B816E2EE-928D-48B5-A76B-398870FFC6FD}' />
+    </worksheet>
+    <worksheet name='KPI-3'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Book Antiqua' fontsize='12'>Total Ventes</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (dashboard_final)' name='federated.045fqjc1mdmfvx1arw7qy0oos4dr' />
+          </datasources>
+          <datasource-dependencies datasource='federated.045fqjc1mdmfvx1arw7qy0oos4dr'>
+            <column caption='Nb Ventes' datatype='integer' name='[nb_ventes]' role='measure' type='quantitative' />
+            <column-instance column='[nb_ventes]' derivation='Sum' name='[sum:nb_ventes:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' value='99' />
+            <format attr='width' value='84' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[sum:nb_ventes:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{8DBD9EF8-4931-422C-AE83-5811762F12AE}' />
+    </worksheet>
+    <worksheet name='Ventes par Client'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Book Antiqua' fontsize='12'>&lt;</run>
+            <run bold='true' fontname='Book Antiqua' fontsize='12'>Sheet Name</run>
+            <run bold='true' fontname='Book Antiqua' fontsize='12'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (dashboard_final)' name='federated.045fqjc1mdmfvx1arw7qy0oos4dr' />
+          </datasources>
+          <datasource-dependencies datasource='federated.045fqjc1mdmfvx1arw7qy0oos4dr'>
+            <column caption='Nb Ventes' datatype='integer' name='[nb_ventes]' role='measure' type='quantitative' />
+            <column caption='Nom' datatype='string' name='[nom]' role='dimension' type='nominal' />
+            <column-instance column='[nom]' derivation='None' name='[none:nom:nk]' pivot='key' type='nominal' />
+            <column-instance column='[nb_ventes]' derivation='Sum' name='[sum:nb_ventes:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='378' />
+            <format attr='height' value='207' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[none:nom:nk]' />
+              <wedge-size column='[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[sum:nb_ventes:qk]' />
+              <size column='[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[sum:nb_ventes:qk]' />
+              <text column='[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[none:nom:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{0A212168-00EE-4A50-B424-0169A4ED82F2}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Multi-Cloud Analytics Dashboard'>
+      <style />
+      <size maxheight='860' maxwidth='650' minheight='560' minwidth='420' />
+      <zones>
+        <zone h='21553' id='3' name='KPI-1' w='26769' x='769' y='10576' />
+        <zone h='23025' id='4' name='KPI-2' w='18000' x='29385' y='10174' />
+        <zone h='23561' id='5' name='KPI-3' w='20308' x='60615' y='9237' />
+        <zone h='34270' id='7' name='Ventes par Client' w='60000' x='40615' y='30388' />
+        <zone h='36680' id='6' name='CA par Pays' w='42000' x='154' y='30656' />
+        <zone h='23695' id='10' name='Données Fédérées' w='100769' x='0' y='71888' />
+        <zone forceUpdate='true' h='8969' id='11' type-v2='text' w='65538' x='15385' y='0'>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='15' underline='true'>Tableau de Bord Multi-Cloud</run>
+          </formatted-text>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1500' minheight='1500' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='13' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97858' id='12' param='vert' type-v2='layout-flow' w='97538' x='1231' y='1071'>
+                <zone forceUpdate='true' h='8969' id='11' type-v2='text' w='65538' x='15385' y='0'>
+                  <formatted-text>
+                    <run bold='true' fontcolor='#000000' fontname='Benton Sans Book' fontsize='15' underline='true'>Tableau de Bord Multi-Cloud</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='203' h='23561' id='5' is-fixed='true' name='KPI-3' w='20308' x='60615' y='9237'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='199' h='23025' id='4' is-fixed='true' name='KPI-2' w='18000' x='29385' y='10174'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='185' h='21553' id='3' is-fixed='true' name='KPI-1' w='26769' x='769' y='10576'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='34270' id='7' is-fixed='true' name='Ventes par Client' w='60000' x='40615' y='30388'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='36680' id='6' is-fixed='true' name='CA par Pays' w='42000' x='154' y='30656'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='204' h='23695' id='10' is-fixed='true' name='Données Fédérées' w='100769' x='0' y='71888'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{3DBF3F19-FDA5-4CAA-AC1F-B3FCAD10D25A}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='worksheet' maximized='true' name='CA par Pays'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F04056AD-2E12-4726-B62A-C50AC011BECE}' />
+    </window>
+    <window class='worksheet' name='Ventes par Client'>
+      <cards>
+        <edge name='left'>
+          <strip size='150'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='170'>
+            <card pane-specification-id='0' param='[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[none:nom:nk]' type='color' />
+            <card pane-specification-id='0' param='[federated.045fqjc1mdmfvx1arw7qy0oos4dr].[sum:nb_ventes:qk]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F48F912D-74ED-4D0F-BE49-4CA6EF50095C}' />
+    </window>
+    <window class='worksheet' name='KPI-1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5CAF9660-1972-40EB-96E7-EBE53A38FB44}' />
+    </window>
+    <window class='worksheet' name='KPI-2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3E0B0917-5412-4CFE-8A61-1D9789912718}' />
+    </window>
+    <window class='worksheet' name='KPI-3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F58D333F-DDB5-483E-9C2B-1A2255B3BB1E}' />
+    </window>
+    <window class='worksheet' name='Données Fédérées'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{7D8A9ED6-29C6-47EC-8BC5-05D7428297BD}' />
+    </window>
+    <window class='dashboard' name='Multi-Cloud Analytics Dashboard'>
+      <viewpoints>
+        <viewpoint name='CA par Pays'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Données Fédérées' />
+        <viewpoint name='KPI-1' />
+        <viewpoint name='KPI-2' />
+        <viewpoint name='KPI-3' />
+        <viewpoint name='Ventes par Client' />
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{74F49E17-DAB3-40F2-A1F6-9C9D3AAA472C}' />
+    </window>
+  </windows>
+</workbook>

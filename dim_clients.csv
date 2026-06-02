@@ -1,0 +1,5 @@
+id,nom,ville,pays,nb_ventes,ca_total
+4,Fatima Zahra,Rabat,Maroc,1,150.0,trino_user,2026-05-21 18:16:22.813656
+2,Sophie Martin,Paris,France,2,2000.0,trino_user,2026-05-21 18:16:22.813656
+3,John Smith,New York,USA,1,450.0,trino_user,2026-05-21 18:16:22.813656
+1,Ahmed Benali,Casablanca,Maroc,2,2000.0,trino_user,2026-05-21 18:16:22.813656

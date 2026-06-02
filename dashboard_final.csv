@@ -1,0 +1,5 @@
+﻿id,nom,ville,pays,nb_ventes,ca_total_euros,source_cloud
+2,Sophie Martin,Paris,France,2,2000.0,Multi-Cloud
+1,Ahmed Benali,Casablanca,Maroc,2,2000.0,Multi-Cloud
+3,John Smith,New York,USA,1,450.0,Multi-Cloud
+4,Fatima Zahra,Rabat,Maroc,1,150.0,Multi-Cloud

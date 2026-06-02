@@ -1,0 +1,37 @@
+﻿version: '3.8'
+
+services:
+  trino:
+    image: trinodb/trino:428
+    container_name: trino
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./trino-config:/etc/trino
+    depends_on:
+      - postgres-local
+
+  postgres-local:
+    image: postgres:15
+    container_name: postgres-local
+    environment:
+      POSTGRES_USER: trino_user
+      POSTGRES_PASSWORD: Trino-123
+      POSTGRES_DB: federated_data
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+    container_name: redis-cache
+    ports:
+      - "6379:6379"
+    command: redis-server --maxmemory 512mb --maxmemory-policy allkeys-lru
+    volumes:
+      - redis_data:/data
+
+volumes:
+  postgres_data:
+  redis_data:

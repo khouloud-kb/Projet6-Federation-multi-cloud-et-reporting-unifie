@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: public
+    description: 'Raw data from cloud sources'
+    tables:
+      - name: clients
+        description: 'Clients from AWS Supabase'
+      - name: ventes
+        description: 'Sales from Azure Neon'
+      - name: clients_backup
+        description: 'Backup clients from GCP TiDB'

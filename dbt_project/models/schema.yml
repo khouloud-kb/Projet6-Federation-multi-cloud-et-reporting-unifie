@@ -1,0 +1,19 @@
+﻿version: 2
+
+models:
+  - name: stg_clients
+    columns:
+      - name: id
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_ventes
+    columns:
+      - name: id
+        tests:
+          - not_null
+          - unique
+      - name: client_id
+        tests:
+          - not_null

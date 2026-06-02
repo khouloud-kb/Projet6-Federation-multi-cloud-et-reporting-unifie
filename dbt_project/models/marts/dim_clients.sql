@@ -1,0 +1,2 @@
+{{ config(materialized='table') }}
+SELECT c.id, c.nom, c.ville, c.pays, COUNT(v.id) as nb_ventes, COALESCE(SUM(v.montant), 0) as ca_total FROM {{ ref('stg_clients') }} c LEFT JOIN {{ ref('stg_ventes') }} v ON c.id = v.client_id GROUP BY c.id, c.nom, c.ville, c.pays
